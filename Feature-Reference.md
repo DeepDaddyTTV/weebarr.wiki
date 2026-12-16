@@ -20,6 +20,8 @@ It provides:
   - `Bingeable`
   - `Filler`
 
+The summary cards adapt to the dashboard space available. Labels and subtitles wrap within their own area so they stay separate from the counts. Narrow phone layouts keep the cards in a single column.
+
 Each anime card can show:
 
 - Poster art
@@ -170,6 +172,12 @@ Built-in themes:
 - `Color Picker`
 
 It also supports imported community themes using validated token JSON packs.
+
+## Mobile and PWA
+
+Supported browsers can install Weebarr to the home screen using its PWA manifest and icons. The app still uses your hosted Weebarr URL and its responsive navigation.
+
+On iPhone Duo, the PWA does not add native right-side navigation. iOS and Safari control that area; Weebarr keeps its regular phone navigation and does not force a wider viewport. [WebKit's Duo guidance](https://webkit.org/blog/18486/) explains the current separation between web content and system controls.
 
 ## Authentication
 
